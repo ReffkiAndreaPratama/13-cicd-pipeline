@@ -1,0 +1,6 @@
+__pycache__/
+dist/
+ci_report.json
+*.egg-info/
+build/
+*.tmp
